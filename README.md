@@ -276,3 +276,19 @@ The producer updates the schedule when feedback creates extra work.
 | Storyboard timing, continuity, player choice, and result | Section 6 |
 
 **Submission reminder:** The storyboard currently contains three detailed panel briefs, not finished illustrated pictures. Add the three actual picture panels before submitting if your teacher requires the visual panels themselves.
+
+
+---
+
+## 12. STUDIO 02 — Last Piece Standing production package
+
+The simplified Classic Arcade Pixel production direction and supporting concept documentation are in the [production folder](production/README.md).
+
+- [Production overview and art direction](production/README.md)
+- [Six-shot video prompts and editing steps](production/video-prompts.md)
+- [Pretend store page and press-sheet copy](production/marketing-copy.md)
+- [STUDIO 02 rubric checklist](production/rubric-checklist.md)
+
+**Concept disclaimer:** AI gameplay concept — not a playable game.
+
+The production folder documents the requested concept artwork and video package. The binary image and MP4 exports are not currently stored in this repository.
