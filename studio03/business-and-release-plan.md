@@ -7,7 +7,7 @@
 
 ## 1. Team, jobs, and ownership
 
-The studio uses four core members who share the eight required jobs. Outside specialists are paid for defined work.
+The studio uses four core members who share the eight required jobs. Outside specialists are paid to support the artist and animator when extra pixel-art or animation work is needed; they are not counted as additional core jobs.
 
 | Job | Owner | Main responsibility |
 |---|---|---|
