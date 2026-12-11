@@ -292,3 +292,10 @@ The simplified Classic Arcade Pixel production direction and supporting concept 
 **Concept disclaimer:** AI gameplay concept — not a playable game.
 
 The production folder documents the requested concept artwork and video package. The binary image and MP4 exports are not currently stored in this repository.
+
+
+---
+
+## 13. STUDIO 03 — Business, release, and player support
+
+The STUDIO 03 business, pricing, advertising, release, support, accessibility, privacy, and social-media deliverables are in [production/03-business-and-release.md](production/03-business-and-release.md). This file includes the rubric checklist and the three written skill explanations.
