@@ -68,3 +68,10 @@ Make the chess-to-battle transition explicit with a gold **CAPTURE BATTLE!** ban
 ## Asset availability note
 
 The generated PNG/JPG artwork and MP4 were created as separate downloadable files in the ChatGPT session. This GitHub production folder currently documents their contents and specifications; the binary artwork/video files have not yet been added to the repository.
+
+
+---
+
+## STUDIO 03 business and release package
+
+See [03-business-and-release.md](03-business-and-release.md) for the work schedule, risks, budget, price and sales calculations, store page, four ads, release kit, player-support kit, privacy plan, accessibility options, and social-media explanation.
