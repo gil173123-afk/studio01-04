@@ -5,7 +5,7 @@
 **Slogan:** Every move matters.  
 **Audience:** Teenagers (13–18)  
 **Platform:** PC / Desktop  
-**Visual style:** Classic chess style  
+**Visual style:** Simplified Classic Arcade Pixel  
 **Genre:** Chess strategy with top-down shooter battles  
 **Players:** Two players
 
