@@ -298,4 +298,11 @@ The production folder documents the requested concept artwork and video package.
 
 ## 13. STUDIO 03 — Business, release, and player support
 
-The STUDIO 03 business, pricing, advertising, release, support, accessibility, privacy, and social-media deliverables are in [production/03-business-and-release.md](production/03-business-and-release.md). This file includes the rubric checklist and the three written skill explanations.
+The STUDIO 03 deliverables are organized in the [studio03 folder](studio03/).
+
+- [Business plan, team, 12-task schedule, risks, budget, prices, sales math, store page, and four ads](studio03/business-and-release-plan.md)
+- [Release announcement, pretend publisher email, and nine-step release plan](studio03/release-kit.md)
+- [Five FAQs, bug-report template, support reply, community rules, first-update plan, accessibility, and privacy plan](studio03/player-support-and-privacy.md)
+- [STUDIO 03 rubric checklist](studio03/rubric-checklist.md)
+
+**Planning note:** Store fees and costs are estimates selected for the assignment. Release materials are drafts only. The project remains a concept presentation, not a playable game.
